@@ -1,0 +1,400 @@
+ body{
+
+  background-color: rgb(0, 0, 0);
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+
+
+.navigation {
+
+
+
+    display: flex;
+
+
+
+    flex-wrap: wrap;
+
+
+
+    justify-content: center;
+
+
+
+    align-items: center;
+
+
+
+    gap: 20px;
+
+
+
+    padding: 20px 0;
+
+
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+
+
+    margin-bottom: 50px;
+
+
+
+}
+
+
+
+
+
+
+
+.navigation a {
+
+
+
+    text-decoration: none;
+
+
+
+    color: #e0e0e0;
+
+
+
+    font-size: 0.85rem;
+
+
+
+    font-weight: 500;
+
+
+
+    letter-spacing: 1px;
+
+
+
+    transition: 0.3s ease;
+
+
+
+    padding: 5px 10px;
+
+
+
+}
+
+
+
+
+
+
+
+.navigation a:hover {
+
+
+
+    color: #ffffff;
+
+
+
+    text-shadow: 0 0 10px rgba(255, 218, 68, 0.5);
+
+
+
+}
+
+
+
+
+
+
+
+.search {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    background: rgba(255, 255, 255, 0.05);
+
+
+
+    border-radius: 50px;
+
+
+
+    padding: 5px 15px;
+
+
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+
+
+}
+
+
+
+
+
+
+
+.srch {
+
+
+
+    background: transparent;
+
+
+
+    border: none;
+
+
+
+    color: white;
+
+
+
+    padding: 5px;
+
+
+
+    outline: none;
+
+
+
+    width: 50px;
+
+
+
+}
+
+
+
+
+
+
+
+.btn {
+
+
+
+    background: #ffffff;
+
+
+
+    border: none;
+
+
+
+    padding: 6px 15px;
+
+
+
+    border-radius: 20px;
+
+
+
+    cursor: pointer;
+
+
+
+    font-weight: 600;
+
+
+
+    font-size: 0.7rem;
+
+
+
+    text-transform: uppercase;
+
+
+
+    transition: 0.3s;
+
+
+
+}
+
+
+
+
+
+
+
+.btn:hover {
+
+
+
+    background: #ffffff;
+
+
+
+    transform: scale(1.05);
+
+
+
+}
+
+
+
+
+
+
+
+.webinfo img {
+
+
+
+  width: 100%; 
+
+  height: 250px;  
+
+  max-width: 1920px; 
+
+  aspect-ratio: 16/9;
+
+  object-fit: cover;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.webinfo h1 {
+
+  text-align: center;
+
+  font-size: 22px;
+
+  margin-bottom: 20px;
+
+  color: white;
+
+}
+
+
+
+
+
+label {
+
+  display: block;
+
+  font-size: 14px;
+
+  margin-bottom: 5px;
+
+}
+
+
+
+
+
+input[type="email"],
+
+input[type="password"] {
+
+  width: 30%;
+
+  padding: 8px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #ffffff;
+
+  border-radius: 4px;
+
+  margin-left: 680px;
+
+}
+
+
+
+
+
+#submit {
+
+  width: 10%;
+
+  padding: 8px;
+
+  background-color: #fefefe;
+
+  color: rgb(0, 0, 0);
+
+  border: none;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+  margin-left: 850px;
+
+}
+
+
+
+
+
+#go {
+
+  width: 100%;
+
+  padding: 8px;
+
+  margin-top: 10px;
+
+  background-color: #000000;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 4px;
+
+  cursor: pointer;
+
+}
+
+
+
+
+
+#message,
+
+.status-text {
+
+  margin-top: 10px;
+
+  font-size: 13px;
+
+  text-align: center;
+
+}
+
